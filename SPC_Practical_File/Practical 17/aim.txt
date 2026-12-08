@@ -1,0 +1,1 @@
+Write the program to print the number multiplication grid pattern (1 to 6).

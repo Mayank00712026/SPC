@@ -1,0 +1,1 @@
+Write a program to print the following patterns: (a) Full Pyramid of Stars (b) Inverted Half Pyramid.
